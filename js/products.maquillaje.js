@@ -305,7 +305,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Capilar",
   name: "Kit Accesorios Pelo Luxé - KAP2505",
-  price: 2000,
+  price: 20000,
   image: "images/productos/Maquillaje/Capilar/KAP2505.jpg",
   description: "El set de cuatro piezas esenciales para un cabello siempre organizado, estilizado y con ese toque elegante que marca la diferencia en el día a día.\n\n- Incluye peine, cepillo, scrunchie (moña) y hebillas — los accesorios que más usas en la rutina diaria reunidos en un solo kit resistente y con acabado moderno.\n- El peine desenreda sin romper comenzando desde las puntas; el cepillo pule y aporta brillo en cabello seco; el scrunchie sujeta el cabello siendo mucho más amable que las ligas convencionales que quiebran y dejan marcas, clave para cabellos rizados, teñidos o con tratamientos; las hebillas fijan mechones, crean patillas o dan ese detalle de estilo al recogido. Todo apto para cabello liso, ondulado, rizado o colocho.\n- Compacto y portátil para el bolso, la mochila o el gym — porque el cabello bien cuidado no tiene excusas ni espera.",
   category_new: "Nueva colección"
@@ -447,7 +447,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Rostro",
   name: "Iluminador en Trío Cloud - CHT1253",
-  price: 5000,
+  price: 10000,
   image: "images/productos/Maquillaje/Rostro/CHT1253.jpg",
   description: "¡Dale un glowy espectacular a tu piel con este trío de iluminadores!\nConsigue una piel radiante y el brilli brilli perfecto con este set de 3 iluminadores en tonos: Rosa tornasol, dorado, plateado.\nTextura suave y de excelente pigmentación.\nAcabado luminoso y natural.\nEmpaque compacto, ideal para llevar en tu cartera o cosmetiquera.\nSe difumina fácilmente, dejando la piel tersa y con efecto glow.",
   category_new: "Oferta"
@@ -826,7 +826,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Rostro",
   name: "Encrespador Luxé Mini Plástico - EMT2504",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Rostro/EMT2504.jpg",
   description: "- Su diseño mini cabe en cualquier bolso sin ocupar espacio, diseñado para adaptarse a la forma del ojo y proporcionar una curva progresiva y natural desde la base de la pestaña hasta las puntas.\n- La almohadilla de caucho suave trabaja la pestaña de manera amable generando la curva sin el doblado brusco que causa ruptura.\n- El básico de mirada más completo del bolso, cuatro funciones en un solo accesorio portátil de la línea Luxé.",
   category_new: "Nueva colección"
@@ -889,7 +889,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Rostro",
   name: "Kit Rubores Toy - Ktt2249",
-  price: 12000,
+  price: 8000,
   image: "images/productos/Maquillaje/Rostro/Ktt2249.jpg",
   description: "Consigue un look poderoso con este dúo infaltable de rubores. Incluye un rubor en crema y uno en polvo de la misma tonalidad. Este kit es perfecto para dar color a las mejillas con un efecto saludable y fresco. Permite aplicar el producto en crema para un acabado radiante y fundente, y usar el polvo para sellarlo, prolongando su duración e incrementando la intensidad del tono. Son de alta pigmentación y acabado mate garantizan un efecto prolijo y de larga duración. Son de único tono.",
   category_new: "Nueva colección"
@@ -1284,7 +1284,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Rostro",
   name: "Iluminador Pin - IPU1654",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Rostro/IPU1654.jpg",
   description: "¡El glowy nunca faltará en tu vida si este iluminador conforma tu maquillaje!\nVienen dos tonos de iluminador prensado, uno en tono champaña y otro en rosa champaña.\nTienen una pigmentación de otro planeta. Con poco producto satura increíble.\nSu textura es suave.\nLlévala contigo siempre."
 },
@@ -1393,7 +1393,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Labios",
   name: "Brillo Llavero Hippie Chic - BHC2273",
-  price: 10000,
+  price: 6000,
   image: "images/productos/Maquillaje/Labios/BHC2273.jpg",
   description: "Dale brillo a tus labios y estilo a tus accesorios con este gloss, que incluye un llavero metálico decorativo ideal para colgar en tu bolso, llaves o tener en tu cosmetiquera.\nSu fórmula ligera aporta un acabado brillante con destellos y deja los labios con un look fresco y divertido.\n\nGloss labial con acabado brillante y efecto glitter.\nTextura suave y fácil de aplicar.\n\nDos tonos disponibles: uno rosado y uno oro rosa perfectos que aportan unos destellos sutiles.",
   category_new: "Nueva colección"
@@ -1459,7 +1459,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Labios",
   name: "Kit X 3 Brillos Bloom To Shine - Bbs2096",
-  price: 18000,
+  price: 10000,
   image: "images/productos/Maquillaje/Labios/Bbs2096.jpg",
   description: "Acá está el secreto para unos labios radiantes y deslumbrantes! Estos glosses o brillos labiales sirven para aportar luminosidad, dar un efecto de volumen y crear un acabado jugoso en los labios. Este kit incluye 3 brillos satinados ideales para cualquier ocasión. Con una textura ligera tipo gloss, proporciona un brillo duradero sin dejar sensación pegajosa en los labios. Su fragancia te cautivará. Úsalos solos o sobre tu labial mate favorito para un acabado luminoso y sofisticado.",
   category_new: "Nueva colección"
@@ -1644,7 +1644,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Labios",
   name: "Kit X 3 Gloss Mood Pills - Bmp1920",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Labios/Bmp1920.jpg",
   description: "Estas píldoras son el remedio perfecto para el síndrome de maquillaje aburrido.\nKit de 3 glosses con el glow más precioso de todos.\nUtilízalas para devolverle el brillo y glamour a tus looks.\nEn cada cajita encuentras 3 tonos diferentes, entre oro rosa, rosado y uno con destellos dorados.",
   category_new: "Nueva colección"
@@ -1974,7 +1974,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Ojos",
   name: "Sombra Hollywood - SHT1310",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Ojos/SHT1310.jpg",
   description: "- Esta paleta incluye tonos muy versátiles y cálidos entre naranjas, rojizos y cafés, con acabados mate y satinados, ideales para cualquier ocasión.\n- Pigmentación construible que se adapta a cualquier maquillaje sea de día o noche.\n- Textura suave y fácil de difuminar.\n- Presentación inspirada en una cinta de película: ¡compacta y hermosa!\nSe envían surtidas.",
   category_new: "Nueva colección"
@@ -2216,7 +2216,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Cejas",
   name: "Kit De Cejas Basic Brows - DT25",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Cejas/DT25.jpg",
   description: "Terminar tu maquillaje, mirarte al espejo y sentir que tu rostro se ve sin fuerza porque tus cejas están despobladas, rebeldes o mal enmarcadas ya no será un problema. Ya no vas a salir de casa y notar a mitad del día que un huequito quedó sin rellenar y no tienes cómo solucionarlo en el camino. ¡Es momento de despedirse de las cejas invisibles y darle la bienvenida a unas cejas de microblanding pero hechas por ti! Este práctico kit está diseñado para ayudarte a lograr unas cejas perfectamente definidas y naturales, estés donde estés. Incluye todo lo que necesitas en un solo estuche compacto: 3 tonalidades de sombras para cejas en tonos universales que se adaptan a todo tipo de piel, 1 sombra satinada plateada para iluminar debajo del arco de la ceja y 1 brocha angular pequeña para una aplicación precisa. Es la combinación de tonos adaptables ideal para crear un efecto degradado, suave y sin líneas duras, haciéndolo perfecto para llevar en tu cosmetiquera o bolso y retocar en cualquier lugar o momento del día."
 },
@@ -2469,7 +2469,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Corporal",
   name: "Crema Mantequilla Orange - CMO2402",
-  price: 20000,
+  price: 28000,
   image: "images/productos/Maquillaje/Corporal/CMO2402.jpg",
   description: "Disfruta una experiencia sensorial con su delicioso aroma a naranja y sutiles brillos dorados que iluminan la piel. Su fórmula contiene componentes que ayudan a mantener la hidratación, dejando una sensación suave, fresca y luminosa. Los destellos y su fragancia tienen excelente durabilidad, ideales para resaltar la piel durante el día."
 },
@@ -2478,7 +2478,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Corporal",
   name: "Crema Mantequilla Fresh - CMF2399",
-  price: 20000,
+  price: 28000,
   image: "images/productos/Maquillaje/Corporal/CMF2399.jpg",
   description: "Aporta frescura y luminosidad a tu piel con su aroma fresco y brillos dorados que realzan el aspecto natural.\nContiene componentes que ayudan a conservar la hidratación, deja la piel suave, ligera y con un glow sutil. Su aroma y destellos se mantienen por más tiempo, brindando una sensación agradable y duradera."
 },
@@ -2805,7 +2805,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Accesorios",
   name: "Esponja Panda - Ept2411",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Accesorios/Ept2411.jpg",
   description: "- Su set de dos tamaños cubre toda la rutina sin necesitar herramientas adicionales: la esponja grande, de textura ultra suave y flexible, difumina bases líquidas, correctores en crema y polvos en mejillas y frente sin dejar marcas ni líneas; la esponja pequeña trabaja las zonas de precisión: ojeras, contorno de ojos, nariz.\n- Donde la exactitud hace toda la diferencia. La clave del resultado perfecto está en usarlas húmedas para productos líquidos: el agua suaviza la textura, reduce la absorción del producto y genera el efecto \"segunda piel\" que hace que la base parezca que no existe.\n- Compatible con todos los formatos (líquidos, cremas y polvos), son la herramienta complementaria perfecta para la Base Aura Trendy y para cualquier base o corrector del portafolio.",
   category_new: "Nueva colección"
@@ -3124,7 +3124,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Capilar",
   name: "Hair Clip Mariposa Grande - Hmg2327",
-  price: 10000,
+  price: 8000,
   image: "images/productos/Maquillaje/Capilar/Hmg2327.jpg",
   description: "Sujeta todo tu cabello con total firmeza y un diseño que se robará todas las miradas. Esta pinza en formato grande con silueta de mariposa está pensada para recoger melenas abundantes o hacer moños completos de manera rápida, segura y sin halar el cuero cabelludo. Enrolla tu cabello, abre la pinza y engánchala en el centro del recogido. Haz un giro suave en tu cabello hacia arriba y sujétalo completo con la mariposa para un peinado veraniego en segundos.",
   category_new: "Nueva colección"
@@ -3152,7 +3152,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Capilar",
   name: "Cepillo Espiral - Cet1985",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Capilar/Cet1985.jpg",
   description: "¡Un cabello saludable! La parte más importante es: ¿Con qué y cómo lo peinas? Este cepillo controlará el frizz y no maltratará tu cabello.\nSus cerdas especiales ayudan a peinar el cabello, aportando un acabado suave y manejable.\nEs de un material ligero y flexible.\nPeina suavemente cualquier tipo de cabello sin maltratarlo.\nPuede ser usado en cabello seco o mojado.",
   category_new: "Nueva colección"
@@ -3213,7 +3213,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Capilar",
   name: "Cepillo Snake - Cst1977",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Capilar/Cst1977.jpg",
   description: "¡Mantén tu cabello perfecto siempre! Trendy un cepillo especialmente diseñado para facilitar tu rutina capilar.\nSu material y sus cerdas desenreda el cabello de una forma suave, aportando un acabado brillante.\nSu tamaño es perfecto para llevar a todas partes, es ligero y flexible.\nSus cerdas son suaves y gracias a su flexibilidad se deslizan fácilmente sobre cualquier tipo de cabello.",
   category_new: "Nueva colección"
@@ -3223,7 +3223,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Cuidado Facial",
   name: "Papeletas Anti Grasa Hombre - Pht1588",
-  price: 15000,
+  price: 10000,
   image: "images/productos/Maquillaje/Cuidado_Facial/Pht1588.jpg",
   description: "¡La solución ideal para controlar la grasa facial en hombres! Son las mismas papeletas efectivas de siempre hechas a base de Aloe Vera y Té Verde, pero en una presentación renovada para que tu novio las lleve con él a todo lado. Controlan el brillo y absorben el exceso de grasa en cualquier momento del día. Su cajita con 100 unidades tiene el tamaño perfecto para cargar sin estorbar. Presiona una hoja sobre el rostro según sea necesario. Guardarlas en el bolsillo del abrigo o en el carro ayuda a tenerlas a la mano antes de cualquier reunión importante.",
   category_new: "Nueva colección"
@@ -3263,7 +3263,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Accesorios",
   name: "Organizador Brochas Redondo - Om20",
-  price: 15000,
+  price: 20000,
   image: "images/productos/Maquillaje/Accesorios/Om20.jpg",
   description: "Mantén tu espacio ordenado y elegante con este organizador acrílico de 3 compartimentos.\n\nDiseño giratorio: Accede fácilmente a tus productos desde cualquier ángulo.\nVersátil y práctico: Ideal para brochas, pestañinas, delineadores, lápices y más.\nAhorra espacio: Perfecto para mantener tu tocador limpio y organizado.\nMaterial resistente: Acrílico transparente que combina con cualquier estilo.\n\n¡Una solución funcional y con estilo para espacios más organizados!",
   category_new: "Nueva colección"
@@ -3326,7 +3326,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Accesorios",
   name: "Cosmetiquera Mármol Trendy - CMT649",
-  price: 8000,
+  price: 15000,
   image: "images/productos/Maquillaje/Accesorios/CMT649.jpg",
   description: "La cosmetiquera Trendy Mármol es el complemento perfecto para llevar tus esenciales de maquillaje y cuidado personal de forma práctica y con mucho estilo. Su diseño moderno con acabado tipo mármol le da un toque elegante y sofisticado, ideal para usar todos los días o llevar de viaje.\nCuenta con el espacio ideal para organizar tus productos favoritos sin ocupar demasiado espacio en el bolso, maleta o escritorio. Además, está elaborada con materiales resistentes y de fácil limpieza, pensados para brindar mayor durabilidad y comodidad en el uso diario",
   category_new: "Oferta"
@@ -3414,7 +3414,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Rostro",
   name: "Corrector Rosado Barbie - MTT2391",
-  price: 10000,
+  price: 15000,
   image: "images/productos/Maquillaje/Rostro/MTT2391.jpg",
   description: "Ilumina y neutraliza las ojeras con el Corrector Rosado Barbie de Trendy.",
   colaboracion: "Mattel",
