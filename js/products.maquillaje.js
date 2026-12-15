@@ -78,6 +78,984 @@
 
 const PRODUCTS_MAQUILLAJE = [
 {
+  id: "KNL2783",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Kit Navideño Latte - KNL2783",
+  price: 30000,
+  image: "images/productos/Maquillaje/Ojos/KNL2783.jpg",
+  description: "¡El regalo perfecto para las amantes del maquillaje, con un delicioso toque de café! Este kit reúne tres productos: una paleta de sombras con cinco tonos tierra (tres mates y dos metálicos), un gloss con péptidos y aroma a café, y un labial en barra con shimmer que aporta un toque luminoso. Los dos productos para labios vienen en tonos cafés, ideales para un look cálido y elegante. Brillo de 10 ml y labial de 1.5 g. ¡Perfecto para regalar (o regalarte) esta Navidad!",
+  category_new: "Nueva colección"
+},
+{
+  id: "KNB2784",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Kit Navideño Bombón - KNB2784",
+  price: 30000,
+  image: "images/productos/Maquillaje/Ojos/KNB2784.jpg",
+  description: "¡Un regalo irresistible para las amantes del maquillaje! Incluye tres productos para crear looks llenos de color y personalidad: una paleta de sombras con cinco tonos vino y rojizos (tres mates y dos metálicos), un gloss con péptidos y delicioso aroma a cereza, y un labial en barra con shimmer que aporta un toque luminoso a los labios. Brillo de 10 ml y labial de 1.5 g. ¡El detalle ideal para esta temporada navideña!",
+  category_new: "Nueva colección"
+},
+{
+  id: "KND2785",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Kit Navideño Dúo Cotton - KND2785",
+  price: 35000,
+  image: "images/productos/Maquillaje/Rostro/KND2785.jpg",
+  description: "¡Consigue un maquillaje impecable desde la preparación hasta el último paso! Este dúo incluye un primer facial de 30 ml que ayuda a alisar visualmente la piel, difuminar la apariencia de poros y líneas de expresión y controlar el brillo para facilitar la aplicación de la base. Lo complementa un fijador facial de 100 ml que ayuda a prolongar la duración del maquillaje mientras aporta hidratación y frescura. ¡Un regalo práctico y de larga duración!",
+  category_new: "Nueva colección"
+},
+{
+  id: "KNB2786",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Kit Navideño Fluffy - KNB2786",
+  price: 50000,
+  image: "images/productos/Maquillaje/Rostro/KNB2786.jpg",
+  description: "¡Todo lo que necesitas para un maquillaje impecable en un solo kit! Reúne cuatro esenciales: un primer facial (20 ml) que ayuda a suavizar la textura de la piel y difuminar visualmente los poros, un polvo compacto dual con tonos rosado y banana (8.5 g), un fijador facial (80 ml) que ayuda a prolongar la duración del maquillaje y una adorable borla en forma de corazón. ¡El regalo más tierno de la temporada!",
+  category_new: "Nueva colección"
+},
+{
+  id: "KNT2509",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Block De Notas Trendy - KNT2509",
+  price: 12000,
+  image: "images/productos/Maquillaje/Accesorios/KNT2509.jpg",
+  description: "¡Haz que tus ideas cobren vida con un toque de color y diversión! Este block de notas es perfecto para tomar apuntes, escribir recordatorios, hacer listas y organizar tus pendientes del día a día. Tiene 100 hojas internas de 80 g con impresión full color y contraportada de tapa dura. Su diseño divertido lo convierte en el complemento ideal para el estudio, el trabajo o para llevarlo siempre contigo. ¡Un básico de papelería para que nunca se te escape una idea!",
+  category_new: "Nueva colección"
+},
+{
+  id: "CCN2861",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Calendario Niñas - CCN2861",
+  price: 40000,
+  image: "images/productos/Maquillaje/Accesorios/CCN2861.jpg",
+  description: "¡Un mundo de dulces, colores y sorpresas! Este calendario trae 10 sorpresas: accesorios para el cabello (un caucho, dos moños y una peinilla), un espejo, una agenda argollada, una cartuchera para guardar sus cositas favoritas y cuatro productos de maquillaje: bálsamo labial con aroma a uva, brillo labial con olor a fresa, esmalte para uñas y sombras para ojos. Una cajita llena de pequeños tesoros para que las niñas jueguen, se diviertan y dejen volar su imaginación. ¡El regalo perfecto para esta Navidad!",
+  category_age: "Para niñas",
+  category_new: "Nueva colección"
+},
+{
+  id: "BBS2169",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Polvo Suelto Banana Boom - BBS2169",
+  price: 15000,
+  image: "images/productos/Maquillaje/Rostro/BBS2169.jpg",
+  description: "¡Tus polvos compactos favoritos, ahora en versión suelta! Este polvo suelto matifica el rostro y es ideal para la técnica de baking, sin dejar sensación de piel seca o tirante. Su textura suave de subtono cálido se adapta fácilmente al nivel de cobertura que busques y deja un acabado mate aterciopelado. Apto para todo tipo de piel. Contenido neto: 4 g.",
+  category_new: "Nueva colección"
+},
+{
+  id: "PMT1741",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Polvo Suelto Master Touch - PMT1741",
+  price: 25000,
+  image: "images/productos/Maquillaje/Rostro/PMT1741.jpg",
+  description: "¡Sella y perfecciona tu maquillaje en un solo paso! Este polvo suelto fija tus productos cremosos y controla el exceso de grasa para mantener el rostro fresco durante el día. Incluye una tapa protectora antiderrame, ideal para llevarlo en tu cosmetiquera de forma segura. Acabado mate, apto para todo tipo de piel. Disponible en 3 tonos. Contenido neto: 6.5 g.",
+  category_new: "Nueva colección",
+  tonos: ["01", "02", "03"]
+},
+{
+  id: "PCA2800",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Polvos Compactos Andrómeda - PCA2800",
+  price: 20000,
+  image: "images/productos/Maquillaje/Rostro/PCA2800.jpg",
+  description: "¡Un básico de maquillaje que ahora llega en su versión más sofisticada! Su presentación luxury con acabado metálico trae espejo integrado para tus retoques. Su fórmula micropulverizada ofrece una textura aterciopelada, ideal para sellar el maquillaje, suavizar visualmente la piel y conseguir un acabado natural. Tono banana, acabado mate y cobertura ligera. Contenido neto: 11 g.",
+  category_new: "Nueva colección"
+},
+{
+  id: "KCF1673",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Torre De Rubor, Iluminador Y Contorno Cat Face - KCF1673",
+  price: 15000,
+  image: "images/productos/Maquillaje/Rostro/KCF1673.jpg",
+  description: "¡Tres infaltables en un práctico empaque apilable! Esta torre combina un rubor en tono rosita durazno, un iluminador oro rosa y un bronzer en crema universal para definir, dar color y aportar luz a tu rostro. Su textura suave y ligera se adhiere a la perfección sin sobrecargar la piel. Apta para todo tipo de piel. Contenido neto: 3.5 g.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "ELR23",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Rubor Eclipse Lunar - ELR23",
+  price: 10000,
+  image: "images/productos/Maquillaje/Rostro/ELR23.jpg",
+  description: "¡El rubor en polvo infaltable para sellar o usar en solitario! Fija tus rubores líquidos o cremosos para que no se transfieran y duren más durante el día. Su textura fina se difumina sin esfuerzo desde las mejillas hacia la sien, con acabado mate. Apto para todo tipo de piel. Hay 4 tonos disponibles y se envían surtidos. Contenido neto: 5 g.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "PQT1980",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Primer Queen - PQT1980",
+  price: 15000,
+  image: "images/productos/Maquillaje/Rostro/PQT1980.jpg",
+  description: "¡Un lienzo terso y suave para realzar tu look! Este primer ayuda a disminuir la textura visible de los poros y deja la piel sedosa al tacto. Es ideal para preparar el rostro y lograr una aplicación del maquillaje más uniforme y cuidada. Apto para todo tipo de piel. Contenido neto: 20 ml.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "PPT2174",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Primer Pop - PPT2174",
+  price: 15000,
+  image: "images/productos/Maquillaje/Rostro/PPT2174.jpg",
+  description: "¡Textura ligera y cremosa para preparar tu piel sin pesadez! Se absorbe rápido, no deja sensación grasosa y aporta un acabado velvet sutil. Ayuda a que el rostro se sienta suave y listo para recibir tu maquillaje. Apto para todo tipo de piel. Contenido neto: 30 ml.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "PM04",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Primer Rosas Grande - PM04",
+  price: 15000,
+  image: "images/productos/Maquillaje/Rostro/PM04.jpg",
+  description: "¡Formato gigante para hidratar y controlar el brillo! Este primer ayuda a brindar hidratación, regular los brillos y prolongar la duración de tu maquillaje, con acabado mate. Es ideal si lo usas a diario y quieres rendimiento extra por más tiempo. Apto para todo tipo de piel. Contenido neto: 60 ml.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "FRT1755",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Fijador Retro Face - FRT1755",
+  price: 15000,
+  image: "images/productos/Maquillaje/Rostro/FRT1755.jpg",
+  description: "¡El sellador de alta resistencia para un rostro intacto y de larga duración! Actúa como un escudo sobre el maquillaje sin dejar sensación pesada ni pegajosa después de secar. Con solo un par de atomizaciones ayuda a fijar tu look manteniendo la intensidad de tus productos. Apto para todo tipo de piel. Contenido neto: 110 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "LVD1939",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Labial Velvet Dúo - LVD1939",
+  price: 10000,
+  image: "images/productos/Maquillaje/Labios/LVD1939.jpg",
+  description: "¡Un dúo excepcional para tus labios con dos de los colores más versátiles! Los dos labiales son de textura velvet: por un lado encuentras un rojo carmín y por el otro un tono más fucsia. No resecan los labios ni dejan sensación pesada o grasosa, y tienen acabado mate con destellos. Contenido neto: 2.5 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "KCL1674",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Torre Cat Para Labios Y Mejillas - KCL1674",
+  price: 15000,
+  image: "images/productos/Maquillaje/Labios/KCL1674.jpg",
+  description: "¡Todo para verte rosadita lo encuentras en este producto! Tienes 3 tonos en uno solo: un coral oscuro, uno más violeta y otro rojo, que se adaptan a todos los tipos de piel y puedes usar tanto en labios como en mejillas. Incluye un pequeño espejo de alta definición para tus retoques. Alta pigmentación y acabado luminoso. Contenido neto: 6 g.",
+  category_new: "Nueva colección"
+},
+{
+  id: "LCL1577",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Labial Cat Lip - LCL1577",
+  price: 15000,
+  image: "images/productos/Maquillaje/Labios/LCL1577.jpg",
+  description: "¡La salvación para unos labios cuarteados! Este bálsamo labial tiene su centro en forma de corazón que ayuda a suavizar e hidratar los labios, aportando vitalidad durante el día. Su textura es ultra suave y muy fácil de aplicar, con acabado glowy. Disponible en 6 tonos entre rosas, nudes y naranjas preciosos. Contenido neto: 3.2 g.",
+  category_new: "Nueva colección",
+  tonos: ["01", "02", "03", "04", "05", "06"]
+},
+{
+  id: "KDL1765",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Kit De Labios Delicious Lips - KDL1765",
+  price: 15000,
+  image: "images/productos/Maquillaje/Labios/KDL1765.jpg",
+  description: "¡Labios definidos y naturales en segundos con este dúo infaltable! Combina un lápiz cremoso para perfilar con precisión (0.8 g) y un crayón labial para rellenar (2.3 g), con acabado semimate. Viene en dos tonos nude neutros que se adaptan a todo tipo de piel. ¡Perfecto para tu look de todos los días!",
+  category_new: "Nueva colección"
+},
+{
+  id: "LVA2689",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Labial Velvet Andrómeda - LVA2689",
+  price: 15000,
+  image: "images/productos/Maquillaje/Labios/LVA2689.jpg",
+  description: "¡El favorito que estabas esperando está de regreso! Vuelve con una presentación más luxury y una fórmula líquida que conquista desde la primera aplicación. Su textura ligera y aterciopelada se desliza suavemente sobre los labios, con acabado velvet de larga duración. Disponible en 10 tonos. Contenido neto: 2 ml.",
+  category_new: "Nueva colección",
+  tonos: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"]
+},
+/* AGOTADO — oculto en la web
+{
+  id: "BHG1893",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Brillo De Labios Hologlam - BHG1893",
+  price: 5000,
+  image: "images/productos/Maquillaje/Labios/BHG1893.jpg",
+  description: "¡Destellos tornasol para un acabado jugoso, radiante y lleno de glamour! Su fórmula cómoda y ligera se desliza suavemente sin dejar sensación pesada, aportando un brillo tridimensional único. Su aplicador ancho de corte diagonal cubre los labios de forma uniforme en una sola pasada. Úsalo solo para un look fresco o encima de tu labial mate favorito. Hay 4 tonos y se envían surtidos. Contenido neto: 3.4 ml.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "PW15",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Reparador De Labios Power Lips - PW15",
+  price: 10000,
+  image: "images/productos/Maquillaje/Labios/PW15.jpg",
+  description: "¡La mascarilla cremosa sin color que rescata tus labios de día y de noche! Está formulada con manteca de karité y palma brasileña, y crea una capa fresca que hidrata profundamente mientras duermes. No aporta color y deja un acabado luminoso. Apta para todo tipo de piel.",
+  category_new: "Nueva colección"
+},
+{
+  id: "KCB2158",
+  category: "maquillaje",
+  subcategory: "Cejas",
+  name: "Kit De Cejas Bakery - KCB2158",
+  price: 10000,
+  image: "images/productos/Maquillaje/Cejas/KCB2158.jpg",
+  description: "¡La combinación perfecta de pomada y sombra para unas cejas de alto impacto! Define la estructura de tus cejas y sella el color para que el maquillaje no se mueva durante el día. Su fórmula suave se difumina de forma fluida, con cobertura media y larga duración. Apto para todo tipo de piel.",
+  category_new: "Nueva colección"
+},
+{
+  id: "CBG2167",
+  category: "maquillaje",
+  subcategory: "Cejas",
+  name: "Gel Fijador De Cejas Glow - CBG2167",
+  price: 15000,
+  image: "images/productos/Maquillaje/Cejas/CBG2167.jpg",
+  description: "¡El gel fijador incoloro que mantiene tus cejas peinadas y en su lugar por mucho tiempo! Su cepillo pulidor integrado levanta y fija cada vello, logrando un efecto laminado moderno sin aportar peso ni color. Fijación media, apto para todo tipo de piel. Contenido neto: 13 ml.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "GF19",
+  category: "maquillaje",
+  subcategory: "Cejas",
+  name: "Gel Fijador De Cejas - GF19",
+  price: 15000,
+  image: "images/productos/Maquillaje/Cejas/GF19.jpg",
+  description: "¡El fijador transparente de gran tamaño para esculpir y fijar tus cejas todo el día! Controla los vellos rebeldes y te permite realizar técnicas orgánicas, semiorgánicas o tradicionales sin alterar el color natural. Su fórmula ligera no aporta pesadez ni deja sensación pegajosa. Contenido neto: 14 ml.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "CAM01",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Delineador En Plumón - CAM01",
+  price: 10000,
+  image: "images/productos/Maquillaje/Ojos/CAM01.jpg",
+  description: "¡El delineador ideal para resaltar la mirada al instante! Su secado inmediato evita que se corra y mantiene el trazo intacto. Su punta delgada ofrece una precisión superior para líneas finas de larga duración, con acabado mate. Apto para todo tipo de piel. Contenido neto: 1 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "DBT2160",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Delineador Plumón Bee - DBT2160",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/DBT2160.jpg",
+  description: "¡Precisión y elegancia con su plumón ultradelgado apto para cualquier estilo! Facilita la transición entre looks naturales o dramáticos sin necesidad de cambiar de producto. Su punta flexible te permite regular el grosor del trazo o rellenar según la presión que hagas. Alta pigmentación y acabado mate. Contenido neto: 0.6 ml.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "DRT1329",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Delineador Glitter Rock - DRT1329",
+  price: 8000,
+  image: "images/productos/Maquillaje/Ojos/DRT1329.jpg",
+  description: "¡El pop de brillo que le faltaba a tu mirada! Dale un toque de brillo y color a tus looks con este delineador de fórmula de secado rápido y larga duración, que mantiene la purpurina en su lugar. Su punta delgada te permite crear delineados precisos y fáciles de hacer. Hay 4 tonos y se envían surtidos. Contenido neto: 7 ml.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "EY17",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Lápiz De Ojos Café - EY17",
+  price: 10000,
+  image: "images/productos/Maquillaje/Ojos/EY17.jpg",
+  description: "¡El tono café que necesitas para definir tu mirada! Este lápiz delineador tiene textura en gel y fórmula de secado rápido, mientras se desliza fácilmente para crear trazos definidos y precisos. Alta pigmentación y acabado mate. Contenido neto: 1 g.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "CM05",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Pestañina Cat - CM05",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/CM05.jpg",
+  description: "¡Pestañas ultranegras, tupidas y con un volumen de impacto inmediato! Su cepillo de goma alcanza las pestañas desde la raíz hasta la punta, separándolas sin dejar grumos, para un alargamiento instantáneo en todo tipo de pestañas. Fórmula lavable. Contenido neto: 16 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "BM07",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Pestañina Boom - BM07",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/BM07.jpg",
+  description: "¡Efecto pestañas postizas al instante con microfibras que multiplican tu volumen! Resiste el día a día sin correrse con el calor y es súper fácil de retirar al final de la jornada. Sus fibras se adhieren al momento para dar una densidad increíble. Fórmula lavable. Contenido neto: 15 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "MP08",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Pestañina Poodle - MP08",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/MP08.jpg",
+  description: "¡Alargamiento y definición limpia en cada pasada! Su cepillo plástico de cerdas cortas atrapa hasta los vellos más rebeldes y evita el efecto pesado y los grumos. Deja tus pestañas separadas, elevadas y con un acabado impecable. Fórmula lavable. Contenido neto: 15 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "SCT1278",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Candy - SCT1278",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/SCT1278.jpg",
+  description: "¡Un viaje de color con 12 tonos pastel y un glitter de impacto! Esta paleta súper completa incluye su propia brochita para aplicar y retocar donde estés. Sus polvos de alta pigmentación y fácil difuminado se deslizan como seda sobre el párpado, para crear desde looks suaves de diario hasta propuestas súper creativas. Contenido neto: 18 g.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "ES0494",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Rainbow - ES0494",
+  price: 25000,
+  image: "images/productos/Maquillaje/Ojos/ES0494.jpg",
+  description: "¡Una explosión de pigmentos prensados en tonos neón y pastel que le da vida a cualquier look! Trae 20 tonos de alta pigmentación, perfectos cuando quieres arriesgarte con delineados gráficos o un maquillaje creativo fuera de lo común. Su textura es súper suave y se desliza con facilidad. Contenido neto: 1.3 g por tono.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "C09",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Frutas Uva - C09",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/C09.jpg",
+  description: "¡La paleta en tonos morados y lilas que está súper en tendencia! Eleva tus looks con contrastes modernos y elegantes que le dan un giro total a tu mirada. Sus 9 sombras en acabados mate, metálico y satinado son tan intensas que aplicar y difuminar se vuelve facilísimo. Contenido neto: 11.7 g.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "C08",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Frutas Peach - C08",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/C08.jpg",
+  description: "¡El naranja es el nuevo neutro! Sal de la zona de confort con sus 9 tonos cálidos entre mates, metálicos y satinados que te dejan pasar de algo sutil a algo ultravibrante. Sus sombras se difuminan con facilidad y su empaque compacto cabe en cualquier bolso. Contenido neto: 11.7 g.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "B56",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Color Studio - B56",
+  price: 50000,
+  image: "images/productos/Maquillaje/Ojos/B56.jpg",
+  description: "¡35 tonos llenos de color con calidad profesional para desatar toda tu creatividad! Esta paleta de la marca Beauty Glazed combina pigmentos prensados mate y satinados de difuminado limpio y alta pigmentación, ideal para maquillajes artísticos o vibrantes. Contenido neto: 63 g.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "SBT1841",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Bear - SBT1841",
+  price: 12000,
+  image: "images/productos/Maquillaje/Ojos/SBT1841.jpg",
+  description: "¡El básico coqueto de 6 tonos tierra y rosa sutil que te salva cualquier maquillaje de día! Su formato compacto no ocupa espacio en tu bolso y trae acabados mate y satinado. Su pigmentación es construible, así que tú decides si vas por algo natural o con más intensidad. Viene en dos referencias que se envían surtidas. Contenido neto: 11.7 g.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "SBT1880",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Blossom - SBT1880",
+  price: 15000,
+  image: "images/productos/Maquillaje/Ojos/SBT1880.jpg",
+  description: "¡Maquillajes cálidos y otoñales en cuestión de segundos! Combina 9 tonos entre naranjas, cafés y rojizos mate junto a dorados y rosas satinados, de alta pigmentación. Su tamaño compacto entra en cualquier bolso. Tip: si preparas el párpado con corrector sellado, la adherencia es increíble. Contenido neto: 6.2 g.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "SSC1799",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Líquida Space Cosmic - SSC1799",
+  price: 3000,
+  image: "images/productos/Maquillaje/Ojos/SSC1799.jpg",
+  description: "¡La tendencia holográfica del momento para darle un giro galáctico a tus looks! Sus tonos tornasol varían entre dorado, plateado, rosa y terracota, y su textura líquida se integra sin esfuerzo para que brilles con luz propia. Alta pigmentación. Hay 6 tonos y se envían surtidos. Contenido neto: 2 g.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "SRO1919",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Roll On - SRO1919",
+  price: 6000,
+  image: "images/productos/Maquillaje/Ojos/SRO1919.jpg",
+  description: "¡El icónico polvo de hadas de nuestra niñez en un formato práctico y renovado! Llena tu piel de destellos al instante sin hacer reguero. Su roll on se desliza con suavidad dejando un pigmento ultraligero en tonos radiantes: dorado, oro rosa y plateado. Contenido neto: 2.5 g.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "B52",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Sombra Perfixt - B52",
+  price: 35000,
+  image: "images/productos/Maquillaje/Ojos/B52.jpg",
+  description: "¡18 tonos de calidad profesional para dominar desde los looks neutros hasta los rojizos más intensos! Esta paleta de la marca Beauty Glazed tiene una fórmula sedosa que se funde con la piel de manera uniforme, para lograr transiciones limpias y un acabado de impacto. Alta pigmentación. Contenido neto: 25.2 g.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "DYT2589",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Llavero Peluche Stitch Y Trapos - DYT2589",
+  price: 20000,
+  image: "images/productos/Maquillaje/Accesorios/DYT2589.jpg",
+  description: "¡Lleva a tus personajes favoritos contigo a todas partes! Este kit inspirado en Stitch de Disney incluye dos adorables llaveros de peluche: Stitch y Trapos. Su tamaño práctico los hace perfectos para decorar bolsos, mochilas o cosmetiqueras y darles un toque divertido y lleno de personalidad.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DY2214",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Tinta De Labios Princesas Bella - DY2214",
+  price: 20000,
+  image: "images/productos/Maquillaje/Labios/DY2214.jpg",
+  description: "¡Un tono borgoña rojizo, romántico y modulable para cualquier ocasión! Inspirada en Bella de Princesas de Disney, su textura ligera se desliza suavemente y te permite difuminar desde un efecto sutil hasta un acabado semimate intenso y duradero. Ideal para lucir impecable de día y de noche. Contenido neto: 4 ml.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "DY2206",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Brillo Gloss Princesas Ariel - DY2206",
+  price: 15000,
+  image: "images/productos/Maquillaje/Labios/DY2206.jpg",
+  description: "¡Efecto cristal hidratante y aroma delicioso inspirado en el mar! Inspirado en Ariel de Princesas de Disney, su fórmula ligera y nada pegajosa mantiene tus labios suaves y radiantes durante todo el día. Disponible en tonos caramelo y rojizo, ideal para lucir solo o encima de tu labial favorito. Contenido neto: 4 ml.",
+  colaboracion: "Disney",
+  category_new: "Agotado",
+  tonos: ["01", "02"]
+},
+*/
+{
+  id: "DY2215",
+  category: "maquillaje",
+  subcategory: "Labios",
+  name: "Kit Labios En Barra Princesas Rapunzel - DY2215",
+  price: 25000,
+  image: "images/productos/Maquillaje/Labios/DY2215.jpg",
+  description: "¡El combo nude de 2 piezas para una sonrisa definida y elegante! Inspirado en Rapunzel de Princesas de Disney, incluye un delineador retráctil de trazo suave (0.4 g) y un labial en barra cremoso de acabado semimate (3 ml) que se deslizan uniformemente. Su fórmula mantiene la suavidad con excelente duración para looks de día o de noche.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DY2208",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Rubor Contorno Princesas Mulán Y Bella - DY2208",
+  price: 20000,
+  image: "images/productos/Maquillaje/Rostro/DY2208.jpg",
+  description: "¡Perfección y dimensión en tu rostro en pocos minutos! Inspirado en Mulán y Bella de Princesas de Disney, este dúo compacto combina un rubor rosa coral vibrante y un bronceador cálido de textura sedosa que se difumina sin esfuerzo. Incluye espejo Full HD para tus retoques. Acabado mate satinado y cobertura media. Contenido neto: 2.5 g.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DY2209",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Rubor Iluminador Princesas Cenicienta Y Rapunzel - DY2209",
+  price: 20000,
+  image: "images/productos/Maquillaje/Rostro/DY2209.jpg",
+  description: "¡Luminosidad natural y mejillas radiantes en un solo estuche! Inspirado en Cenicienta y Rapunzel de Princesas de Disney, combina un rubor compacto en tono durazno suave con un iluminador oro rosa de textura sedosa que resalta tus facciones sin esfuerzo. Incluye espejo Full HD para retoques. Contenido neto: 2.5 g.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DY2213",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Iluminador Tornasol Princesas Cenicienta - DY2213",
+  price: 20000,
+  image: "images/productos/Maquillaje/Rostro/DY2213.jpg",
+  description: "¡Destellos rosados con efecto mágico para un glow de cuento! Inspirado en Cenicienta de Princesas de Disney, este polvo mineralizado tornasol aporta un acabado glowy, luminoso y elegante. Su textura suave y sedosa se difumina fácilmente para resaltar los puntos estratégicos del rostro. Contenido neto: 4 g.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "DY2216",
+  category: "maquillaje",
+  subcategory: "Ojos",
+  name: "Pestañina Princesas Blancanieves - DY2216",
+  price: 20000,
+  image: "images/productos/Maquillaje/Ojos/DY2216.jpg",
+  description: "¡Mirada definida y alargada de la raíz a la punta! Inspirada en Blancanieves de Princesas de Disney, su cepillo delgado de alta precisión alcanza hasta los vellos más pequeños para separar y estilizar sin grumos. Su fórmula resistente de larga duración mantiene tu curvatura impecable todo el día. Contenido neto: 7 ml.",
+  colaboracion: "Disney",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "DY2188",
+  category: "maquillaje",
+  subcategory: "Rostro",
+  name: "Polvos Sueltos Y Compactos Jack - DY2188",
+  price: 30000,
+  image: "images/productos/Maquillaje/Rostro/DY2188.jpg",
+  description: "¡Sellado profesional 2 en 1 con sistema antiderrames! Inspirado en Jack de El Extraño Mundo de Jack de Disney, reúne un polvo suelto traslúcido con tapa giratoria de seguridad (10 g) y un polvo compacto rosado (6 g) en un mismo estuche. Incluye espejo y aplicadores para ambos. Acabado mate y cobertura construible.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección",
+  tonos: ["01", "02"]
+},
+{
+  id: "DYT2744",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Pinza Peluchito Marcianito Toy Story - DYT2744",
+  price: 6000,
+  image: "images/productos/Maquillaje/Capilar/DYT2744.jpg",
+  description: "¡El marcianito más divertido llega a tu colección! Dale un toque adorable a tus peinados con esta pinza inspirada en los icónicos marcianitos de Toy Story de Disney/Pixar. Su diseño en peluche aporta una textura suave y llamativa, mientras su estructura sujeta con firmeza.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2743",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Kit Pinzas X2 Slinky Toy Story - DYT2743",
+  price: 6000,
+  image: "images/productos/Maquillaje/Capilar/DYT2743.jpg",
+  description: "¡Un toque divertido en tus peinados! Set de dos hebillas metálicas tipo pinza inspiradas en Slinky de Toy Story de Disney/Pixar. Perfectas para sujetar pequeños mechones y darle un toque original a tus looks.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2747",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Moña Woody Y Buzz Toy Story - DYT2747",
+  price: 8000,
+  image: "images/productos/Maquillaje/Capilar/DYT2747.jpg",
+  description: "¡Woody y Buzz llegan para acompañarte en tus peinados! Esta moña inspirada en Woody y Buzz Lightyear de Toy Story de Disney/Pixar es el accesorio ideal para recoger tu cabello con comodidad, con un diseño lleno de color y personalidad.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2745",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Moña Marcianitos Toy Story - DYT2745",
+  price: 8000,
+  image: "images/productos/Maquillaje/Capilar/DYT2745.jpg",
+  description: "¡Un peinado fuera de este mundo! Moña morada satinada acompañada de dos apliques decorativos inspirados en los marcianitos de Toy Story de Disney/Pixar. Su tela tipo satín reduce la fricción y evita tirones en tu cabello.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2746",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Moña Jessie Y Tiro Al Blanco Toy Story - DYT2746",
+  price: 8000,
+  image: "images/productos/Maquillaje/Capilar/DYT2746.jpg",
+  description: "¡Jessie y Tiro al Blanco llegan a tus peinados! Moña rosada satinada con dos apliques decorativos inspirados en Jessie y Tiro al Blanco de Toy Story de Disney/Pixar. Su material tipo satín protege el cabello sin halarlo.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2748",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Moña Rex Toy Story - DYT2748",
+  price: 8000,
+  image: "images/productos/Maquillaje/Capilar/DYT2748.jpg",
+  description: "¡Rex llega para darle un toque divertido a tus peinados! Moña satinada acompañada de dos apliques decorativos inspirados en la cabeza y la cola de Rex de Toy Story de Disney/Pixar. Su tela tipo satín reduce la fricción y evita tirones.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2749",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Hair Clip Marcianito Toy Story - DYT2749",
+  price: 12000,
+  image: "images/productos/Maquillaje/Capilar/DYT2749.jpg",
+  description: "¡Un toque espacial para tus peinados! Hair clip inspirado en los tiernos marcianitos de Toy Story de Disney/Pixar. Su diseño original es perfecto para sujetar pequeños mechones y complementar tus looks.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2750",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Hair Clip Hamm Toy Story - DYT2750",
+  price: 8000,
+  image: "images/productos/Maquillaje/Capilar/DYT2750.jpg",
+  description: "¡Hamm llega para darle un toque divertido a tus peinados! Lleva contigo al cerdito más carismático con este hair clip inspirado en Hamm de Toy Story de Disney/Pixar. Su diseño práctico es ideal para sujetar mechones pequeños y darle personalidad a tu estilo.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2751",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Hair Clip Lotso Toy Story - DYT2751",
+  price: 15000,
+  image: "images/productos/Maquillaje/Capilar/DYT2751.jpg",
+  description: "¡Lotso llega para darle un toque adorable a tus peinados! Hair clip inspirado en Lotso, el icónico osito rosado de Toy Story de Disney/Pixar. Perfecto para sujetar pequeños mechones y complementar tus looks con un detalle lleno de color.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2753",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Hair Clip Forky Toy Story - DYT2753",
+  price: 8000,
+  image: "images/productos/Maquillaje/Capilar/DYT2753.jpg",
+  description: "¡Forky llega para darle un toque original a tus peinados! Hair clip inspirado en Forky de Toy Story de Disney/Pixar, lleno de personalidad e ideal para sujetar pequeños mechones y darle un giro divertido a tu look.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2752",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Hair Clip Slinky Toy Story - DYT2752",
+  price: 10000,
+  image: "images/productos/Maquillaje/Capilar/DYT2752.jpg",
+  description: "¡Slinky llega para darle diversión a tus peinados! Hair clip inspirado en Slinky de Toy Story de Disney/Pixar, fabricado en acetato de celulosa resistente. Ideal para recoger tu cabello con estilo y personalidad.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2754",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Hair Clip Monsters Inc - DYT2754",
+  price: 12000,
+  image: "images/productos/Maquillaje/Capilar/DYT2754.jpg",
+  description: "¡Los monstruos más queridos llegan a tus peinados! Hair clip inspirado en los personajes de Monsters, Inc. de Disney/Pixar como Mike Wazowski, Sullivan y Boo. Perfecto para sujetar pequeños mechones y darle un toque divertido y original a tus looks diarios.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+{
+  id: "DYT2520",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Kit Pinzas Monsters Inc - DYT2520",
+  price: 15000,
+  image: "images/productos/Maquillaje/Capilar/DYT2520.jpg",
+  description: "¡Tus personajes favoritos te acompañan en tu rutina de belleza! Este kit inspirado en Monsters, Inc. de Disney/Pixar incluye 4 pinzas gigantes con diseños de Boo, Mike Wazowski, Sullivan y los monstruos de la película. Son perfectas para mantener el cabello alejado del rostro mientras te maquillas o haces tu skincare, y su formato grande recoge mucho volumen sin dejar marcas.",
+  colaboracion: "Disney",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "SET2168",
+  category: "maquillaje",
+  subcategory: "Cuidado Facial",
+  name: "Sérum Facial Encanto - SET2168",
+  price: 15000,
+  image: "images/productos/Maquillaje/Cuidado_Facial/SET2168.jpg",
+  description: "¡Alta concentración con hamamelis y rosa rugosa para tu piel! Este sérum aporta suavidad e hidratación con una sensación fresca y cuidada. Ideal para integrarlo a tu rutina diaria y consentir tu rostro. Apto para todo tipo de piel. Contenido neto: 30 ml.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "PMT1930",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Kit Splash Y Crema The Perfect Match 01 Texano - PMT1930",
+  price: 15000,
+  image: "images/productos/Maquillaje/Corporal/PMT1930.jpg",
+  description: "¡Frescura cítrica con un fondo dulce y seductor en un dúo práctico! Combina una bruma refrescante con notas de naranja, mandarina, miel y durazno, y una crema hidratante con destellos sutiles que ilumina sin dejar sensación grasosa. Splash de 32 ml y crema de 35 ml, ideales para llevar en el bolso.",
+  category_new: "Nueva colección"
+},
+{
+  id: "PMS1932",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Kit Splash Y Crema The Perfect Match 03 Style - PMS1932",
+  price: 15000,
+  image: "images/productos/Maquillaje/Corporal/PMS1932.jpg",
+  description: "¡Una sinfonía floral fresca e intensa para acompañar tu estilo! Incluye una bruma corporal con notas de grosella negra, higo, flor de azahar y jazmín, y una crema hidratante de aroma delicado que deja tus manos y tu piel suaves sin pesadez. Splash de 32 ml y crema de 35 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "CHR1925",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Crema De Manos Rose - CHR1925",
+  price: 10000,
+  image: "images/productos/Maquillaje/Corporal/CHR1925.jpg",
+  description: "¡Manos suaves, reparadas y con una fragancia deliciosa en cualquier momento! Formulada a base de rosas y aceites minerales, hidrata en profundidad sin sensación pesada. Su tamaño práctico es ideal para llevarla siempre en tu bolso o cosmetiquera. Contenido neto: 50 g.",
+  category_new: "Nueva colección"
+},
+{
+  id: "FYR1964",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Splash Bunny - FYR1964",
+  price: 10000,
+  image: "images/productos/Maquillaje/Corporal/FYR1964.jpg",
+  description: "¡Frescura primaveral dulce y encantadora de larga duración! Su fórmula combina notas frutales de durazno y manzana roja con un corazón floral de lila, flor de cerezo y jazmín, para un aroma agridulce y vibrante. Contenido neto: 85 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "FYR1965",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Splash Fluffy - FYR1965",
+  price: 10000,
+  image: "images/productos/Maquillaje/Corporal/FYR1965.jpg",
+  description: "¡Dulzura frutal con un toque floral envolvente que perdura! Su fórmula fusiona notas jugosas de ciruela y fresa con la suavidad relajante de la manzanilla, perfecta para refrescar tu piel a cualquier hora. Contenido neto: 85 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "PMR1967",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Splash Moon Rose - PMR1967",
+  price: 10000,
+  image: "images/productos/Maquillaje/Corporal/PMR1967.jpg",
+  description: "¡Elegancia natural con notas de rosas, flor de durazno y fondo amaderado! Esta bruma corporal deja una sensación suave y una fragancia delicada de larga duración que evoca la frescura de un jardín al amanecer. Contenido neto: 85 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "PGT2004",
+  category: "maquillaje",
+  subcategory: "Corporal",
+  name: "Splash Pink Garden - PGT2004",
+  price: 10000,
+  image: "images/productos/Maquillaje/Corporal/PGT2004.jpg",
+  description: "¡Explosión tropical fresca con corazón floral y fondo amaderado! Despierta tus sentidos con notas cítricas de maracuyá, piña y fresa que evolucionan hacia delicadas flores blancas. Larga duración. Contenido neto: 85 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "CDT1857",
+  category: "maquillaje",
+  subcategory: "Capilar",
+  name: "Cepillo Antifrizz Rosado - CDT1857",
+  price: 15000,
+  image: "images/productos/Maquillaje/Capilar/CDT1857.jpg",
+  description: "¡Cerdas de doble altura que eliminan los nudos sin reventar el cabello mientras masajean el cuero cabelludo! Fabricado en plástico liviano de fácil limpieza: sus púas largas desenredan con rapidez y las cortas ayudan a suavizar y controlar el frizz. Hay 8 modelos y se envían surtidos.",
+  category_new: "Nueva colección"
+},
+{
+  id: "SHB785",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Shampoo Para Brochas - SHB785",
+  price: 10000,
+  image: "images/productos/Maquillaje/Accesorios/SHB785.jpg",
+  description: "¡Alarga la vida útil de tus brochas y logra un maquillaje más limpio! Remueve residuos de producto, grasa e impurezas sin maltratar las cerdas. Ideal para herramientas de rostro y ojos, dejándolas suaves, libres de acumulación y listas para usar. Contenido neto: 115 ml.",
+  category_new: "Nueva colección"
+},
+{
+  id: "SCT1775",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Sacapuntas Dúo Cosmético - SCT1775",
+  price: 6000,
+  image: "images/productos/Maquillaje/Accesorios/SCT1775.jpg",
+  description: "¡Punta ultrafina en todos tus lápices cosméticos sin quebrar la mina! Sus dos orificios afilan lápices gruesos y delgados con cuchilla metálica especializada. Incluye palita limpiadora integrada para retirar los residuos de forma práctica.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "P115",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Brocha Individual Difuminadora Grande - P115",
+  price: 4000,
+  image: "images/productos/Maquillaje/Accesorios/P115.jpg",
+  description: "¡Transiciones limpias y degradados sin líneas marcadas en tus sombras! Sus cerdas suaves y sueltas en fibra de nylon, con mango de madera, mezclan los tonos en la cuenca del ojo para lograr desde looks suaves hasta ahumados.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "P207",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Brocha Individual Detalles Mini - P207",
+  price: 4000,
+  image: "images/productos/Maquillaje/Accesorios/P207.jpg",
+  description: "¡Precisión milimétrica para el lagrimal, la línea de pestañas y los cortes de cuenca! Elaborada con cerdas suaves en fibra de nylon y mango de madera, aplica y difumina productos en crema o sombras en zonas puntuales con total control.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "BT06",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brocha Ojos X3 Genérica - BT06",
+  price: 15000,
+  image: "images/productos/Maquillaje/Accesorios/BT06.jpg",
+  description: "¡El trío práctico para aplicar y difuminar sombras sin esfuerzo! Tres brochas con cerdas sintéticas de nylon suaves que te permiten depositar color en el párpado, suavizar bordes y crear transiciones limpias en tu maquillaje diario.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "EBS1661",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Basic Everyday Blush - EBS1661",
+  price: 30000,
+  image: "images/productos/Maquillaje/Accesorios/EBS1661.jpg",
+  description: "¡12 herramientas esenciales organizadas en su propio estuche separador! Elaboradas en fibra sintética de nylon suave, reúnen brochas para rostro, ojos y una brocha dual para cejas, para lograr looks completos con orden y precisión.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "BCT1807",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Cristal - BCT1807",
+  price: 25000,
+  image: "images/productos/Maquillaje/Accesorios/BCT1807.jpg",
+  description: "¡5 brochas mini con mango efecto cristal y estuche para retocar donde vayas! Con cerdas sintéticas de nylon suaves, incluye brocha para polvos, brocha de contorno, dos difuminadoras de ojos y brocha de cejas, sin ocupar espacio en tu bolso.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "KCM1729",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brocha Mini Café - KCM1729",
+  price: 50000,
+  image: "images/productos/Maquillaje/Accesorios/KCM1729.jpg",
+  description: "¡8 brochas mini con mango efecto cristal y cosmetiquera en PVC y poliéster! Con cerdas sintéticas suaves, trae 4 brochas para rostro (contorno, rubor, polvos e iluminador) y 4 para ojos (2 lenguas de gato y 2 difuminadoras).",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "KT-10",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Mármol Blanco - KT-10",
+  price: 60000,
+  image: "images/productos/Maquillaje/Accesorios/KT-10.jpg",
+  description: "¡10 brochas profesionales con pelo sintético de nylon ultrasuave y cosmetiquera marmoleada! Reúne herramientas para base, polvos, rubor, contorno, sombras y una brocha dual de cejas, todo en un estuche blanco elegante.",
+  category_new: "Nueva colección"
+},
+{
+  id: "KL10",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Tornasol - KL10",
+  price: 60000,
+  image: "images/productos/Maquillaje/Accesorios/KL10.jpg",
+  description: "¡10 brochas de calidad profesional en cosmetiquera tornasol de fácil limpieza! Con cerdas sintéticas de nylon suaves y mango de madera, incluye 6 brochas para rostro y 4 para ojos para lograr looks completos.",
+  category_new: "Nueva colección"
+},
+/* AGOTADO — oculto en la web
+{
+  id: "KM10",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Mini Rosado - KM10",
+  price: 50000,
+  image: "images/productos/Maquillaje/Accesorios/KM10.jpg",
+  description: "¡10 brochas mini ultrasuaves con mango de madera y cosmetiquera para llevar a todas partes! Con cerdas sintéticas de nylon, te permiten aplicar productos en crema y en polvo en rostro y ojos, e incluyen brocha dual para cejas.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "KT18",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Mármol Negro - KT18",
+  price: 100000,
+  image: "images/productos/Maquillaje/Accesorios/KT18.jpg",
+  description: "¡El set completo de 18 brochas profesionales en cosmetiquera mármol negro! Incluye 8 brochas de rostro (con una kabuki tupida de alta cobertura) y 10 de ojos para difuminar, delinear y definir las cejas con brocha dual. Pelo de fibra de nylon y mango de madera.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "KL11",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Mármol Luxury - KL11",
+  price: 70000,
+  image: "images/productos/Maquillaje/Accesorios/KL11.jpg",
+  description: "¡11 brochas profesionales marcadas por función en cosmetiquera mármol blanco! Con pelo sintético suave y mango de madera, trae 6 brochas de rostro (polvos gigante, base biselada, contorno, rubor, mofeta y corrector) y 5 de ojos.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "KNC1728",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Clásico Negro - KNC1728",
+  price: 80000,
+  image: "images/productos/Maquillaje/Accesorios/KNC1728.jpg",
+  description: "¡12 brochas profesionales (incluye 2 dobles de rostro) en cosmetiquera de PVC y poliéster! Con cerdas ultrasuaves en fibra sintética de nylon y mango de madera, cubre base, polvo, contorno, ojos y cejas con brocha dual.",
+  category_new: "Agotado"
+},
+*/
+/* AGOTADO — oculto en la web
+{
+  id: "KBB2568",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Brown - KBB2568",
+  price: 15000,
+  image: "images/productos/Maquillaje/Accesorios/KBB2568.jpg",
+  description: "¡8 funciones en 4 brochas dobles para un look completo ocupando la mitad de espacio! Incluye brocha doble para polvos, doble para productos en crema, doble difuminadora de ojos y doble para cejas, en un práctico estuche.",
+  category_new: "Agotado"
+},
+*/
+{
+  id: "KBP2506",
+  category: "maquillaje",
+  subcategory: "Accesorios",
+  name: "Kit Brochas Piel Luxé - KBP2506",
+  price: 25000,
+  image: "images/productos/Maquillaje/Accesorios/KBP2506.jpg",
+  description: "¡2 brochas kabuki de corte preciso y 2 mini borlas de felpa en estuche! Sus cerdas sintéticas suaves incluyen una kabuki cuadrada para base y una angular para corrector o para perfilar cejas, más borlas triangulares ideales para la zona de las ojeras.",
+  category_new: "Nueva colección"
+},
+{
   id: "Ksb2285",
   category: "maquillaje",
   subcategory: "Labios",
@@ -829,7 +1807,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Rostro/EMT2504.jpg",
   description: "- Su diseño mini cabe en cualquier bolso sin ocupar espacio, diseñado para adaptarse a la forma del ojo y proporcionar una curva progresiva y natural desde la base de la pestaña hasta las puntas.\n- La almohadilla de caucho suave trabaja la pestaña de manera amable generando la curva sin el doblado brusco que causa ruptura.\n- El básico de mirada más completo del bolso, cuatro funciones en un solo accesorio portátil de la línea Luxé.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "DY2346",
@@ -847,7 +1825,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Rostro",
   name: "Corrector Hidrante Rebel Girl - Crg1420",
-  price: 12000,
+  price: 15000,
   image: "images/productos/Maquillaje/Rostro/Crg1420.jpg",
   description: "¡Un corrector perfecto para el día a día!\nCubre y disimula tus imperfecciones gracias a nuestro corrector Rebel Girl.\nTiene una cobertura media - alta.\nEs muy cremosito.\nTe deja un acabado mate.\nAl cubrir las ojeras logra que la zona del contorno de los ojos se vea mucho más radiante.\nNo es pesado.\nAporta una cobertura uniforme sin dejar parches\nViene en 3 tonos.",
   category_new: "Nueva colección",
@@ -892,7 +1870,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 8000,
   image: "images/productos/Maquillaje/Rostro/Ktt2249.jpg",
   description: "Consigue un look poderoso con este dúo infaltable de rubores. Incluye un rubor en crema y uno en polvo de la misma tonalidad. Este kit es perfecto para dar color a las mejillas con un efecto saludable y fresco. Permite aplicar el producto en crema para un acabado radiante y fundente, y usar el polvo para sellarlo, prolongando su duración e incrementando la intensidad del tono. Son de alta pigmentación y acabado mate garantizan un efecto prolijo y de larga duración. Son de único tono.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Kct2246",
@@ -1286,7 +2264,8 @@ const PRODUCTS_MAQUILLAJE = [
   name: "Iluminador Pin - IPU1654",
   price: 10000,
   image: "images/productos/Maquillaje/Rostro/IPU1654.jpg",
-  description: "¡El glowy nunca faltará en tu vida si este iluminador conforma tu maquillaje!\nVienen dos tonos de iluminador prensado, uno en tono champaña y otro en rosa champaña.\nTienen una pigmentación de otro planeta. Con poco producto satura increíble.\nSu textura es suave.\nLlévala contigo siempre."
+  description: "¡El glowy nunca faltará en tu vida si este iluminador conforma tu maquillaje!\nVienen dos tonos de iluminador prensado, uno en tono champaña y otro en rosa champaña.\nTienen una pigmentación de otro planeta. Con poco producto satura increíble.\nSu textura es suave.\nLlévala contigo siempre.",
+  category_new: "Oferta"
 },
 {
   id: "Slb1927",
@@ -1396,7 +2375,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 6000,
   image: "images/productos/Maquillaje/Labios/BHC2273.jpg",
   description: "Dale brillo a tus labios y estilo a tus accesorios con este gloss, que incluye un llavero metálico decorativo ideal para colgar en tu bolso, llaves o tener en tu cosmetiquera.\nSu fórmula ligera aporta un acabado brillante con destellos y deja los labios con un look fresco y divertido.\n\nGloss labial con acabado brillante y efecto glitter.\nTextura suave y fácil de aplicar.\n\nDos tonos disponibles: uno rosado y uno oro rosa perfectos que aportan unos destellos sutiles.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "KPG2087",
@@ -1462,7 +2441,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Labios/Bbs2096.jpg",
   description: "Acá está el secreto para unos labios radiantes y deslumbrantes! Estos glosses o brillos labiales sirven para aportar luminosidad, dar un efecto de volumen y crear un acabado jugoso en los labios. Este kit incluye 3 brillos satinados ideales para cualquier ocasión. Con una textura ligera tipo gloss, proporciona un brillo duradero sin dejar sensación pegajosa en los labios. Su fragancia te cautivará. Úsalos solos o sobre tu labial mate favorito para un acabado luminoso y sofisticado.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Kcl2095",
@@ -1647,7 +2626,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Labios/Bmp1920.jpg",
   description: "Estas píldoras son el remedio perfecto para el síndrome de maquillaje aburrido.\nKit de 3 glosses con el glow más precioso de todos.\nUtilízalas para devolverle el brillo y glamour a tus looks.\nEn cada cajita encuentras 3 tonos diferentes, entre oro rosa, rosado y uno con destellos dorados.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Bms1596",
@@ -1977,7 +2956,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Ojos/SHT1310.jpg",
   description: "- Esta paleta incluye tonos muy versátiles y cálidos entre naranjas, rojizos y cafés, con acabados mate y satinados, ideales para cualquier ocasión.\n- Pigmentación construible que se adapta a cualquier maquillaje sea de día o noche.\n- Textura suave y fácil de difuminar.\n- Presentación inspirada en una cinta de película: ¡compacta y hermosa!\nSe envían surtidas.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "RROt10",
@@ -2218,7 +3197,8 @@ const PRODUCTS_MAQUILLAJE = [
   name: "Kit De Cejas Basic Brows - DT25",
   price: 10000,
   image: "images/productos/Maquillaje/Cejas/DT25.jpg",
-  description: "Terminar tu maquillaje, mirarte al espejo y sentir que tu rostro se ve sin fuerza porque tus cejas están despobladas, rebeldes o mal enmarcadas ya no será un problema. Ya no vas a salir de casa y notar a mitad del día que un huequito quedó sin rellenar y no tienes cómo solucionarlo en el camino. ¡Es momento de despedirse de las cejas invisibles y darle la bienvenida a unas cejas de microblanding pero hechas por ti! Este práctico kit está diseñado para ayudarte a lograr unas cejas perfectamente definidas y naturales, estés donde estés. Incluye todo lo que necesitas en un solo estuche compacto: 3 tonalidades de sombras para cejas en tonos universales que se adaptan a todo tipo de piel, 1 sombra satinada plateada para iluminar debajo del arco de la ceja y 1 brocha angular pequeña para una aplicación precisa. Es la combinación de tonos adaptables ideal para crear un efecto degradado, suave y sin líneas duras, haciéndolo perfecto para llevar en tu cosmetiquera o bolso y retocar en cualquier lugar o momento del día."
+  description: "Terminar tu maquillaje, mirarte al espejo y sentir que tu rostro se ve sin fuerza porque tus cejas están despobladas, rebeldes o mal enmarcadas ya no será un problema. Ya no vas a salir de casa y notar a mitad del día que un huequito quedó sin rellenar y no tienes cómo solucionarlo en el camino. ¡Es momento de despedirse de las cejas invisibles y darle la bienvenida a unas cejas de microblanding pero hechas por ti! Este práctico kit está diseñado para ayudarte a lograr unas cejas perfectamente definidas y naturales, estés donde estés. Incluye todo lo que necesitas en un solo estuche compacto: 3 tonalidades de sombras para cejas en tonos universales que se adaptan a todo tipo de piel, 1 sombra satinada plateada para iluminar debajo del arco de la ceja y 1 brocha angular pequeña para una aplicación precisa. Es la combinación de tonos adaptables ideal para crear un efecto degradado, suave y sin líneas duras, haciéndolo perfecto para llevar en tu cosmetiquera o bolso y retocar en cualquier lugar o momento del día.",
+  category_new: "Oferta"
 },
 {
   id: "B69",
@@ -2808,7 +3788,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Accesorios/Ept2411.jpg",
   description: "- Su set de dos tamaños cubre toda la rutina sin necesitar herramientas adicionales: la esponja grande, de textura ultra suave y flexible, difumina bases líquidas, correctores en crema y polvos en mejillas y frente sin dejar marcas ni líneas; la esponja pequeña trabaja las zonas de precisión: ojeras, contorno de ojos, nariz.\n- Donde la exactitud hace toda la diferencia. La clave del resultado perfecto está en usarlas húmedas para productos líquidos: el agua suaviza la textura, reduce la absorción del producto y genera el efecto \"segunda piel\" que hace que la base parezca que no existe.\n- Compatible con todos los formatos (líquidos, cremas y polvos), son la herramienta complementaria perfecta para la Base Aura Trendy y para cualquier base o corrector del portafolio.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "AHM1142",
@@ -3127,7 +4107,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 8000,
   image: "images/productos/Maquillaje/Capilar/Hmg2327.jpg",
   description: "Sujeta todo tu cabello con total firmeza y un diseño que se robará todas las miradas. Esta pinza en formato grande con silueta de mariposa está pensada para recoger melenas abundantes o hacer moños completos de manera rápida, segura y sin halar el cuero cabelludo. Enrolla tu cabello, abre la pinza y engánchala en el centro del recogido. Haz un giro suave en tu cabello hacia arriba y sujétalo completo con la mariposa para un peinado veraniego en segundos.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Hct2329",
@@ -3155,7 +4135,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Capilar/Cet1985.jpg",
   description: "¡Un cabello saludable! La parte más importante es: ¿Con qué y cómo lo peinas? Este cepillo controlará el frizz y no maltratará tu cabello.\nSus cerdas especiales ayudan a peinar el cabello, aportando un acabado suave y manejable.\nEs de un material ligero y flexible.\nPeina suavemente cualquier tipo de cabello sin maltratarlo.\nPuede ser usado en cabello seco o mojado.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Dy2082",
@@ -3216,7 +4196,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Capilar/Cst1977.jpg",
   description: "¡Mantén tu cabello perfecto siempre! Trendy un cepillo especialmente diseñado para facilitar tu rutina capilar.\nSu material y sus cerdas desenreda el cabello de una forma suave, aportando un acabado brillante.\nSu tamaño es perfecto para llevar a todas partes, es ligero y flexible.\nSus cerdas son suaves y gracias a su flexibilidad se deslizan fácilmente sobre cualquier tipo de cabello.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Pht1588",
@@ -3226,7 +4206,7 @@ const PRODUCTS_MAQUILLAJE = [
   price: 10000,
   image: "images/productos/Maquillaje/Cuidado_Facial/Pht1588.jpg",
   description: "¡La solución ideal para controlar la grasa facial en hombres! Son las mismas papeletas efectivas de siempre hechas a base de Aloe Vera y Té Verde, pero en una presentación renovada para que tu novio las lleve con él a todo lado. Controlan el brillo y absorben el exceso de grasa en cualquier momento del día. Su cajita con 100 unidades tiene el tamaño perfecto para cargar sin estorbar. Presiona una hoja sobre el rostro según sea necesario. Guardarlas en el bolsillo del abrigo o en el carro ayuda a tenerlas a la mano antes de cualquier reunión importante.",
-  category_new: "Nueva colección"
+  category_new: "Oferta"
 },
 {
   id: "Dpt1778",
@@ -3473,7 +4453,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Labios",
   name: "Lip Balm Princesas Aurora - DY2212",
-  price: 15000,
+  price: 20000,
   image: "images/productos/Maquillaje/Labios/DY2212.jpg",
   description: "- Este bálsamo labial inspirado en Disney Princesas mantendrá tus labios suaves, protegidos y con una sensación de humectación, mientras aporta un delicado tono rosado que realza su apariencia natural.\n- Su textura cremosa se siente ligera, ideal para utilizar solo o antes de aplicar otros productos labiales; si amas tener unos labios saludables con un acabado fresco y natural, este será tu nuevo favorito.",
   colaboracion: "Disney"
@@ -3554,7 +4534,7 @@ const PRODUCTS_MAQUILLAJE = [
   category: "maquillaje",
   subcategory: "Corporal",
   name: "Exfoliante Corporal Summer Trendy 350ml - ES26",
-  price: 20000,
+  price: 15000,
   image: "images/productos/Maquillaje/Corporal/ES26.jpg",
   description: "Disfruta de una piel más suave y renovada con estos exfoliantes corporales. Su textura ayuda a remover células muertas, mientras que sus diferentes aromas a café, almendras y fresa convierten la ducha en un momento agradable. Están disponibles en colores y aromas surtidos. Uso exclusivamente corporal.",
   category_new: "Nueva colección",
