@@ -39,6 +39,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/styles.css">
+<!-- NAVIDAD: capa de temporada (borrar esta línea para quitarla) -->
+<link rel="stylesheet" href="css/navidad.css">
 </head>
 <body class="page-home">
 
@@ -189,6 +191,50 @@
         <path d="M48,13 C53,6 60,5 64,8 C59,11 54,13 48,13 Z" fill="#C9973F"/>
       </svg>
       <span class="deco-divider__line"></span>
+    </div>
+  </section>
+
+  <!-- ===== NAVIDAD: banner de temporada ===== -->
+  <section class="xmas-banner" aria-labelledby="xmasBannerTitle">
+    <div class="container">
+      <div class="xmas-banner__card">
+        <div class="xmas-banner__ornaments" aria-hidden="true">
+          <svg viewBox="0 0 170 150" focusable="false">
+            <defs>
+              <radialGradient id="xmasGold" cx="35%" cy="30%" r="70%">
+                <stop offset="0" stop-color="#FFF3D1"/><stop offset=".45" stop-color="#E7C77F"/><stop offset="1" stop-color="#9C7531"/>
+              </radialGradient>
+              <radialGradient id="xmasBlush" cx="35%" cy="30%" r="70%">
+                <stop offset="0" stop-color="#FFE3EC"/><stop offset=".5" stop-color="#E77FA4"/><stop offset="1" stop-color="#A22458"/>
+              </radialGradient>
+            </defs>
+            <g class="xmas-ornament">
+              <line x1="40" y1="0" x2="40" y2="60" stroke="#E7C77F" stroke-width="1" opacity=".8"/>
+              <rect x="35" y="58" width="10" height="7" rx="1.5" fill="#C9A25E"/>
+              <circle cx="40" cy="81" r="17" fill="url(#xmasGold)"/>
+              <path d="M27 78 Q40 72 53 78" fill="none" stroke="#fff" stroke-width="1" opacity=".5"/>
+            </g>
+            <g class="xmas-ornament xmas-ornament--2">
+              <line x1="96" y1="0" x2="96" y2="36" stroke="#E7C77F" stroke-width="1" opacity=".8"/>
+              <rect x="92" y="34" width="8" height="6" rx="1.2" fill="#C9A25E"/>
+              <circle cx="96" cy="52" r="13" fill="url(#xmasBlush)"/>
+            </g>
+            <g class="xmas-ornament xmas-ornament--3">
+              <line x1="143" y1="0" x2="143" y2="78" stroke="#E7C77F" stroke-width="1" opacity=".8"/>
+              <path d="M143 76l3.6 10.8L158 90l-11.4 3.2L143 104l-3.6-10.8L128 90l11.4-3.2z" fill="url(#xmasGold)"/>
+            </g>
+          </svg>
+        </div>
+        <div class="xmas-banner__text">
+          <p class="xmas-banner__eyebrow">Edición especial · Navidad</p>
+          <h2 class="xmas-banner__title" id="xmasBannerTitle">Regalos que <em>brillan</em></h2>
+          <p>Maquillaje y joyas para consentir a quien más quieres… y a ti misma.</p>
+        </div>
+        <div class="xmas-banner__actions">
+          <a href="maquillaje.html" class="btn btn--xmas-gold">Regalar maquillaje</a>
+          <a href="bisuteria.html" class="btn btn--xmas-line">Joyas para regalar</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -461,5 +507,7 @@
 <script src="js/cart.js"></script>
 <script src="js/carousel.js"></script>
 <script src="js/reviews.js"></script>
+<!-- NAVIDAD: nieve decorativa -->
+<script src="js/navidad.js" defer></script>
 </body>
 </html>
