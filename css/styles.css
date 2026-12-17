@@ -2106,6 +2106,28 @@ em {
   .catalog-pager { flex-wrap: wrap; }
 }
 
+/* ---------- 12b. Productos más arriba en el celular ----------
+   Antes la clienta tenía que bajar casi tres pantallas (título, textos
+   y cuatro filas de filtros) antes de ver el primer producto. Aquí se
+   quitan los textos de adorno y los filtros se hacen más bajitos, para
+   que los productos asomen apenas se abre la página. */
+@media (max-width: 560px) {
+  .page-hero { padding: 18px 0 4px; }
+  .page-hero p.xmas-pill,
+  .page-hero .eyebrow,
+  .page-hero h1 + p { display: none; }
+  .page-hero h1 { font-size: 2rem; margin-bottom: 0.1em; }
+  .page-hero .catalog-search { margin-top: 8px; }
+  .page-hero .catalog-filters { margin-top: 6px; padding-top: 4px; padding-bottom: 0; }
+  .page-hero .catalog-filters::before { margin-top: -14px; width: 56px; font-size: 0.68rem; }
+  .filter-chip--icon { width: 54px; }
+  .filter-chip__icon { width: 40px; height: 40px; }
+  .filter-chip__label { font-size: 0.64rem; line-height: 1.15; }
+  .page-hero .catalog-filters > .filter-chip:not(.filter-chip--icon) { padding: 0.4em 1em; font-size: 0.78rem; }
+  .page-hero .catalog-filters + .catalog-filters { margin-top: 0; }
+  #catalogo { padding-top: 4px; }
+}
+
 /* ---------- 13. Inicio en el celular ----------
    Encabezado más corto para que los carruseles de productos asomen
    en la primera pantalla. */
