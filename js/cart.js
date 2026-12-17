@@ -31,6 +31,21 @@ const ORDER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzVfJJwBB9MldhU3
 // los dos lados a la vez.
 const ORDER_TOKEN = '5EJmuaJk2m_XfyP-4WJGBZ2Cv1AIfBKs';
 
+// ---------- Medición en Google Analytics ----------
+// Manda un evento a Google Analytics (si cargó; con bloqueador de
+// anuncios simplemente no hace nada). Con esto se puede ver en
+// Analytics cuántas personas agregan al carrito, lo abren, envían el
+// pedido o tocan WhatsApp, y no solo cuántas visitan la página.
+function track(eventName, params) {
+  try {
+    if (typeof gtag === 'function') gtag('event', eventName, params || {});
+  } catch { /* nunca debe romper la compra */ }
+}
+
+function gaItems(cart) {
+  return cart.map(i => ({ item_id: i.id, item_name: i.name, price: i.price, quantity: i.qty }));
+}
+
 function getCart() {
   try {
     return JSON.parse(localStorage.getItem(CART_KEY)) || [];
@@ -64,6 +79,11 @@ function addToCart({ id, name, price, image }) {
     cart.push({ id, name, price: Number(price) || 0, image: image || '', qty: 1 });
   }
   saveCart(cart);
+  track('add_to_cart', {
+    currency: 'COP',
+    value: Number(price) || 0,
+    items: [{ item_id: id, item_name: name, price: Number(price) || 0, quantity: 1 }]
+  });
   renderCart();
   // A propósito no abrimos el carrito aquí: la clienta sigue viendo el
   // catálogo y ve la animación de abajo confirmando que se agregó; ella
@@ -320,7 +340,7 @@ function renderCart() {
   }
 
   if (cart.length === 0) {
-    body.innerHTML = '<p class="cart-empty">Tu carrito está vacío. Muy pronto vas a poder agregar productos desde Maquillaje, Joyas y Lo nuevo. 🛍️</p>';
+    body.innerHTML = '<p class="cart-empty">Tu carrito está vacío. Explora Maquillaje y Joyas y toca Agregar en lo que te guste. 🛍️</p>';
   } else {
     body.innerHTML = cart.map(item => `
       <div class="cart-item" data-id="${item.id}">
@@ -344,6 +364,8 @@ function renderCart() {
 }
 
 function openCart() {
+  const cart = getCart();
+  track('view_cart', { currency: 'COP', value: cartTotal(cart), items: gaItems(cart) });
   document.getElementById('cartOverlay')?.removeAttribute('hidden');
   requestAnimationFrame(() => {
     document.getElementById('cartOverlay')?.classList.add('is-open');
@@ -417,6 +439,18 @@ document.addEventListener('DOMContentLoaded', () => {
   renderCart();
 
   document.getElementById('cartToggle')?.addEventListener('click', openCart);
+
+  // Cualquier clic a un enlace de WhatsApp (botón flotante, encabezado,
+  // contacto o el respaldo del carrito) queda contado en Analytics.
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href*="wa.me/"]');
+    if (!link) return;
+    const where = link.closest('#checkoutStatus') ? 'carrito'
+      : link.closest('header') ? 'encabezado'
+      : link.closest('footer, #contacto') ? 'contacto'
+      : 'pagina';
+    track('clic_whatsapp', { ubicacion: where });
+  });
   document.getElementById('cartClose')?.addEventListener('click', closeCart);
   document.getElementById('cartOverlay')?.addEventListener('click', closeCart);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCart(); });
@@ -447,20 +481,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('checkoutForm');
   const extraFields = document.getElementById('checkoutExtraFields');
 
-  // Clienta nueva: hay que diligenciar teléfono y ciudad (además de
-  // nombre y notas, que siempre se piden). Clienta recurrente: con
-  // nombre y notas basta, teléfono y ciudad se ocultan.
+  // El teléfono se pide siempre (así se sabe a quién escribirle aunque
+  // dos clientas tengan el mismo nombre). Clienta nueva: además debe
+  // poner ciudad/dirección. Clienta recurrente: la ciudad se oculta.
   form?.querySelectorAll('input[name="clienta"]').forEach(input => {
     input.addEventListener('change', () => {
       const isNew = input.value === 'nueva' && input.checked;
       if (!extraFields) return;
       extraFields.hidden = !isNew;
-      form.telefono.required = isNew;
       form.ciudad.required = isNew;
-      if (!isNew) {
-        form.telefono.value = '';
-        form.ciudad.value = '';
-      }
+      if (!isNew) form.ciudad.value = '';
     });
   });
 
@@ -475,7 +505,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const customer = {
       clienta,
       nombre: form.nombre.value.trim(),
-      telefono: isNew ? form.telefono.value.trim() : '',
+      telefono: form.telefono.value.trim(),
       ciudad: isNew ? form.ciudad.value.trim() : '',
       notas: form.notas.value.trim()
     };
@@ -487,6 +517,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     try {
       const result = await submitOrder(customer);
+      track('purchase', {
+        transaction_id: `web-${Date.now()}`,
+        currency: 'COP',
+        value: cartTotal(cart),
+        items: gaItems(cart),
+        clienta: customer.clienta
+      });
       if (result === 'ok') {
         setCheckoutStatus('¡Pedido enviado! Te contactaremos pronto por WhatsApp para confirmar. 💌', 'ok');
       } else {
